@@ -1,0 +1,62 @@
+{
+  "teams": {
+    "AURA": {
+      "points": 125
+    },
+    "HORIZON": {
+      "points": 180
+    },
+    "ELEVAND": {
+      "points": 95
+    }
+  },
+  "programs": [
+    {
+      "id": "prog-1",
+      "name": "Live Painting",
+      "completed": false,
+      "participants": [
+        {
+          "id": "p-1",
+          "name": "Ariana Tate",
+          "team": "AURA",
+          "points": 18
+        },
+        {
+          "id": "p-2",
+          "name": "Milo Grant",
+          "team": "HORIZON",
+          "points": 24
+        },
+        {
+          "id": "part-ami4q4m2-1782304671569",
+          "name": "SHABAZ",
+          "team": "AURA",
+          "points": 0
+        }
+      ]
+    },
+    {
+      "id": "prog-2",
+      "name": "Digital Art",
+      "completed": false,
+      "participants": [
+        {
+          "id": "p-3",
+          "name": "Leila Brook",
+          "team": "ELEVAND",
+          "points": 20
+        },
+        {
+          "id": "p-4",
+          "name": "Noah Inoue",
+          "team": "HORIZON",
+          "points": 22
+        }
+      ]
+    }
+  ],
+  "registrationOpen": false,
+  "registrationEndTime": null,
+  "lastUpdated": 1782306521810
+}
